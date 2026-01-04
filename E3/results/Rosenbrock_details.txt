@@ -1,0 +1,6 @@
+CasADi Time: 5.4499 seconds
+NeuroMANCER Sequential Time: 1.0036 seconds
+NeuroMANCER Batch Time: 0.0178 seconds
+Training Time: 55.0505 seconds
+Violation Max: 0.000000000000
+Violation Mean: 0.000000000000

@@ -1,0 +1,13 @@
+Model,PCA Components,Best Parameters
+Linear regression,2,{}
+Random forest,2,"{'max_depth': 10, 'n_estimators': 150}"
+MLP,2,"{'alpha': 0.01, 'hidden_layer_sizes': (32, 32, 32, 32, 32)}"
+Linear regression,6,{}
+Random forest,6,"{'max_depth': None, 'n_estimators': 150}"
+MLP,6,"{'alpha': 0.01, 'hidden_layer_sizes': (32, 32, 32, 32, 32)}"
+Linear regression,10,{}
+Random forest,10,"{'max_depth': None, 'n_estimators': 150}"
+MLP,10,"{'alpha': 0.0001, 'hidden_layer_sizes': (32, 32, 32, 32, 32)}"
+Linear regression,All,{}
+Random forest,All,"{'max_depth': None, 'n_estimators': 150}"
+MLP,All,"{'alpha': 0.01, 'hidden_layer_sizes': (32, 32, 32, 32, 32)}"
